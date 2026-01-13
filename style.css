@@ -1,0 +1,108 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+.header{
+    background: linear-gradient(blue);
+    color: white;
+    text-align: center;
+    padding: 5px;
+}
+.menu ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    background-color: white;
+    margin:0;
+    padding:0;
+}
+.menu li a{
+    display: block;
+    padding: 15px 25px;
+    text-decoration: none;
+    font-weight: 500;
+}
+.menu a:hover {
+    background-color: aqua;
+    color:red;
+}
+.container{
+    width: 1100px;
+    margin:auto;
+    padding-top: 10px;
+}
+.card-wrapper{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+.card{
+    border-radius: 8%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+    transition: background-color 0.5s ease;
+    padding: 10px;
+    width: 800px;
+    background-color: white;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.class a:hover{
+    background-color: red;
+}
+table{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+th{
+    background-color: blue;
+    color: white;
+    padding-left: 10px;
+    padding-top: 20px;
+    padding-right: 300px;
+    padding-bottom: 20px;
+}
+tr{
+    background-color: white;
+}
+td{
+    padding-left: 20px;
+}
+tr:hover{
+    background-color: red;
+}
+.form input:focus{
+    border-color: blue;
+    outline: red;
+}
+body{
+    background-color: beige ;
+}
+.form{
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+    padding-bottom: 10px;
+}
+input{
+    padding-right: 885px;
+    margin-top: 10px;
+    margin-left: 20px;
+}
+select{
+    padding-right: 955px;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+textarea{
+    padding-right: 900px;
+    margin-top: 10px;
+    margin-left: 20px;
+}
+#dangky{
+    background-color: blue;
+    color:white;
+    padding-top: 10px;
+    padding-left: 530px;
+    padding-right: 530px;
+    padding-bottom: 10px;
+    align-self: center;
+}
