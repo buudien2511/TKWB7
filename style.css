@@ -106,3 +106,9 @@ textarea{
     padding-bottom: 10px;
     align-self: center;
 }
+.footer{
+    color: white;
+    background: black;
+    text-align: center;
+    padding: auto;
+}
